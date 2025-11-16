@@ -1,0 +1,458 @@
+/* global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary_color: white;
+    --Sec_color: black;
+    --paragraph: rgb(157, 162, 166);
+    --font: "Alegreya Sans", sans-serif;
+    --family: "Arvo", serif;
+}
+
+h3,
+h1,
+h2 {
+    font-family: var(--family);
+}
+
+a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: .15rem;
+}
+
+body {
+    font-family: var(--font);
+}
+
+img {
+    width: 100%;
+}
+
+.page {
+    height: auto;
+    width: 100%;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1.5fr 1.5fr 1.5fr 0.5fr;
+    grid-auto-columns: 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+        "mobile mobile Learn-more Learn-more"
+        "keyboard computer computer icloud"
+        "games laptop laptop icloud"
+        "Twitter Experience Tv Tv";
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-wrap: wrap;
+}
+
+/* Mobile */
+.mobile {
+    grid-area: mobile;
+}
+
+.text {
+    width: 13rem;
+    padding-top: 5.8rem;
+    padding-inline: 0.5rem;
+}
+
+.head {
+    text-transform: uppercase;
+    color: var(--paragraph);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    line-height: 1.25rem;
+}
+
+.mobile .content h3 {
+    padding-block: 1rem;
+    color: var(--Sec_color);
+    font-weight: 400;
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 2rem;
+}
+
+.paragraph {
+    color: var(--paragraph);
+}
+
+.photo {
+    width: 48%;
+    padding-top: 3rem;
+    padding-left: 5rem;
+}
+
+/* Learn more */
+.Learn-more {
+    grid-area: Learn-more;
+    background-color: rgb(247, 249, 250);
+}
+
+.Learn-more .content {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-block: 12%;
+}
+
+.Learn-more .content h1 {
+    font-weight: 400;
+    font-size: 3rem;
+    padding-block: 0.5rem;
+}
+
+.Learn-more a {
+    color: rgb(2, 204, 222);
+    text-decoration: underline;
+    text-transform: none;
+    font-size: 0.9rem;
+    letter-spacing: normal;
+}
+
+/* icloud */
+.icloud {
+    grid-area: icloud;
+    background-color: rgb(143, 119, 189);
+    color: var(--primary_color);
+    padding-top: 10%;
+}
+
+.icloud .content {
+    flex-direction: column;
+}
+
+.circle {
+    background-color: rgb(129, 102, 176);
+    padding-block: 8%;
+    padding-inline: 16%;
+    border-radius: 50%;
+    margin: auto;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.meet {
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    padding-bottom: 1rem;
+}
+
+.image {
+    width: 75%;
+    margin: auto;
+    padding-top: 1.5rem;
+}
+
+.shape {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-block: 0.5rem;
+    background-color: rgb(139, 114, 181);
+    width: 40%;
+    margin: auto;
+    border-radius: 35px;
+    margin-top: 5%;
+
+}
+
+.shape p {
+    text-transform: uppercase;
+    font-size: .625rem;
+    letter-spacing: 2.4px;
+    font-weight: 700;
+}
+
+.shape img {
+    width: 15px;
+    padding-right: 0.3rem;
+
+}
+
+.icloud h2 {
+    font-size: 2rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+.p {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    max-width: 16rem;
+    text-align: center;
+    margin: auto;
+    padding-bottom: 2rem;
+    line-height: 1.625rem;
+}
+
+.btn {
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    background-color: rgb(255, 202, 10);
+    padding-block: 1rem;
+    border-radius: 2rem;
+}
+
+.btn a {
+    color: var(--Sec_color);
+    font-weight: 700;
+}
+
+/* keyboard */
+.keyboard {
+    grid-area: keyboard;
+    background-color: #f05638;
+    z-index: 4;
+}
+
+.keyboard .content,
+.games .content {
+    flex-direction: column;
+    text-align: center;
+    padding-block: 10%;
+}
+
+.keyboard .content h3,
+.games .content h3 {
+    font-weight: 400;
+    font-size: 1.375rem;
+    padding-block: 1.5rem;
+    margin: auto;
+}
+
+.keyboard .content h3 {
+    width: 15rem;
+    color: var(--primary_color);
+}
+
+.keyboard .content a {
+    color: rgb(255, 202, 10);
+}
+
+/* computer */
+.computer {
+    grid-area: computer;
+    background-color: var(--primary_color);
+}
+
+.computer .content {
+    padding-top: 4rem;
+    flex-direction: row;
+}
+
+.computer h3 {
+    font-weight: 400;
+    font-size: 1.375rem;
+    max-width: 11rem;
+    padding-block: 1rem;
+    line-height: 2rem;
+}
+
+.left {
+
+    width: 65%;
+    margin-left: -1rem;
+}
+
+.left img {
+    margin-bottom: -168px;
+    margin-left: -280px;
+}
+
+.right {
+    margin-left: -200px;
+}
+
+.right p {
+    max-width: 14.5rem;
+    padding-block: 1rem;
+    line-height: 1.625rem;
+}
+
+.right a {
+    color: rgb(40, 201, 222);
+    font-weight: 700;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* games */
+.games {
+    grid-area: games;
+}
+
+.games a {
+    color: rgb(2, 204, 222);
+}
+
+.games .content h3 {
+    width: 8rem;
+}
+
+.games .img {
+    width: 80%;
+    margin-left: -2rem;
+    padding-inline: 5%;
+}
+
+/* laptop */
+.laptop {
+    grid-area: laptop;
+    background-color: #93b6b7;
+    background-image: url(../img/5bc2f42d5a5ed97dab707e7e_UX.png);
+    background-repeat: no-repeat;
+    background-size: 530px;
+    background-position: bottom;
+
+    z-index: 1;
+}
+
+.laptop .content {
+    flex-direction: column;
+}
+
+.best {
+    background-color: rgb(250, 105, 80);
+    width: fit-content;
+    padding: 0.3rem;
+    border-radius: 5px;
+    color: var(--primary_color);
+    font-weight: 700;
+    font-size: .75rem;
+    letter-spacing: .125rem;
+    margin-block: 1rem;
+    margin-left: -1rem;
+}
+
+.laptop h3 {
+    color: var(--primary_color);
+    font-weight: 700;
+    font-size: 1.4rem;
+    max-width: 14rem;
+    text-align: center;
+    margin: auto;
+}
+
+.laptop-photo {
+    position: relative;
+    width: 85%;
+}
+
+.laptop-photo img {
+    position: absolute;
+    top: 4.5rem;
+    right: 4.7rem;
+}
+
+
+/* Twitter */
+.Twitter {
+    grid-area: Twitter;
+    background-color: rgb(56, 213, 245);
+}
+
+.Twitter .content {
+    flex-direction: column;
+
+}
+
+.twitter-content {
+    border-radius: 50%;
+    background-color: rgb(52, 206, 237);
+    margin: auto;
+    padding-block: 18%;
+    padding-inline: 15%;
+    overflow: hidden;
+}
+
+.twitter-logo {
+    width: 25%;
+    padding-bottom: 1rem;
+    margin: auto;
+}
+
+.Twitter h3 {
+    color: var(--primary_color);
+    font-weight: 400;
+    font-size: 1.4rem;
+    max-width: 10rem;
+    text-align: center;
+}
+
+/* Experience */
+.Experience {
+    grid-area: Experience;
+    background-color: var(--primary_color);
+}
+
+.Experience .content {
+    flex-direction: column;
+    margin: auto;
+    transform: translateY(50%);
+}
+
+.Experience h3 {
+    color: var(--Sec_color);
+    font-weight: 400;
+    font-size: 1.4rem;
+    max-width: 14rem;
+    text-align: center;
+}
+
+.popular {
+    background-color: rgb(124, 196, 35);
+    width: fit-content;
+    padding: 0.3rem;
+    border-radius: 5px;
+    color: var(--primary_color);
+    font-weight: 700;
+    font-size: .75rem;
+    margin-bottom: 1rem;
+    margin-inline: auto;
+    letter-spacing: .125rem;
+}
+
+/* TV */
+.Tv {
+    grid-area: Tv;
+    background-color: rgb(43, 43, 43);
+}
+
+.Tv .content {
+    flex-direction: row;
+}
+
+.tv-photo {
+    width: 45%;
+}
+
+.tv-photo img {
+    width: 90%;
+    margin-top: -1.9rem;
+
+}
+
+.Tv h3 {
+    color: var(--primary_color);
+    font-weight: 400;
+    font-size: 1.4rem;
+    max-width: 14rem;
+    margin: auto;
+}

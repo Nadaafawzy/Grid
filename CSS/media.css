@@ -1,0 +1,297 @@
+/* ======> medium Screens <====== */
+@media (max-width:884px) {
+    .container {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto auto 0.7fr 0.7fr 0.3fr auto;
+        grid-template-areas:
+            "Learn-more Learn-more"
+            "mobile mobile"
+            "keyboard games"
+            "computer computer"
+            "Twitter icloud"
+            "laptop icloud"
+            "Experience Experience"
+            "Tv Tv";
+    }
+
+    /* Mobile */
+    .text {
+        width: 35%;
+    }
+
+    .paragraph {
+        max-width: 80%;
+    }
+
+    .photo {
+        width: 38%;
+    }
+
+    /* Learn more */
+    .Learn-more .head {
+        padding-bottom: 1rem;
+    }
+
+    .Learn-more .content {
+        width: 56%;
+        padding-block: 5%;
+    }
+
+    .Learn-more .content h1 {
+        font-size: 2rem;
+    }
+
+    /* keyboard */
+    .keyboard .content h3 {
+        padding-top: 0;
+    }
+
+    /* computer */
+    .computer .content {
+        justify-content: space-around;
+    }
+
+    .computer .left {
+        margin-right: -10rem;
+        padding-left: 5%;
+    }
+
+    .left img {
+        margin-bottom: -10px;
+        margin-left: -280px;
+        width: 90%;
+    }
+
+    .right {
+        width: 45%;
+    }
+
+    .right p {
+        max-width: 24rem;
+        padding-block: 1rem;
+        padding-left: 3rem;
+    }
+
+    .right a {
+        padding-left: 3rem;
+    }
+
+    /* icloud */
+    .icloud .content {
+        padding-bottom: 2rem;
+    }
+
+    .circle {
+        width: 90%;
+    }
+
+    .image {
+        width: 90%;
+    }
+
+    .meet {
+        padding-bottom: 0;
+    }
+
+    .p {
+        max-width: 19rem;
+    }
+
+    /* Twitter */
+    .twitter-content {
+        width: 60%;
+        height: auto;
+        padding-inline: 3%;
+        margin-top: 3rem;
+    }
+
+    .twitter-logo {
+        width: 20%;
+        padding-bottom: 0.5rem;
+    }
+
+    .Twitter h3 {
+        margin: auto;
+    }
+
+    /* laptop */
+    .laptop {
+        background-size: 350px;
+    }
+
+    .laptop h3 {
+        padding-top: 1rem;
+    }
+
+    .laptop-photo img {
+        top: 6.3rem;
+        right: 3.5rem;
+    }
+
+    /* Experience */
+    .Experience {
+        z-index: 1;
+    }
+
+    .Experience h3 {
+        max-width: 100%;
+    }
+
+    /* tv */
+    .Tv h3 {
+        max-width: 35%;
+    }
+
+    .tv-photo img {
+        width: 70%;
+        margin-top: -1rem;
+        margin-left: 3rem;
+    }
+}
+
+/*=======> Small Screens <======== */
+@media (max-width:640px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto 1fr 2fr 0.5fr 0.8fr 2fr 0.5fr auto;
+        grid-template-areas:
+            "Learn-more"
+            "mobile"
+            "keyboard"
+            "games"
+            "computer"
+            "Twitter"
+            "laptop"
+            "icloud"
+            "Experience"
+            "Tv";
+    }
+
+    /* learn more */
+    .Learn-more .content {
+        width: 90%;
+        padding-block: 10%;
+    }
+
+    .Learn-more .content h1 {
+        font-size: 2.5rem;
+        line-height: 60px;
+    }
+
+    /* Mobile */
+    .mobile .content {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .text {
+        width: 90%;
+    }
+
+    .photo {
+        width: 70%;
+        padding-left: 3rem;
+        margin-bottom: -5px;
+    }
+
+    /* keyboard */
+    .keyboard .img {
+        width: 80%;
+    }
+
+    /* games */
+    .games {
+        background-color: rgb(247, 249, 250);
+    }
+
+    .games .content h3 {
+        width: 100%;
+    }
+
+    .games .img {
+        margin-left: 0;
+    }
+
+    /* computer */
+    .computer .content {
+        /* overflow-x: hidden; */
+        justify-content: flex-start;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+    .left img {
+        width: 190%;
+        margin-bottom: 0;
+        margin-left: -430px;
+    }
+
+    .left {
+        width: 100%;
+        margin-left: 0.5rem;
+    }
+
+    .left h3 {
+        max-width: 39rem;
+        margin-bottom: 2rem;
+
+    }
+
+    .right {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .right p {
+        width: 39rem;
+        padding-left: 1rem;
+    }
+
+    .right a {
+        padding-left: 1rem;
+    }
+
+    /* Twitter */
+    .twitter-content {
+        margin-top: 0;
+    }
+
+    /* laptop */
+    .laptop {
+        background-size: 310px;
+    }
+
+    .laptop-photo img {
+        top: 2.8rem;
+        right: 3rem;
+    }
+
+    /* experience */
+    .Experience h3 {
+        max-width: 80%;
+    }
+
+    /* tv */
+    .Tv .content {
+        flex-direction: column;
+        padding-top: 1rem;
+        padding-bottom: 4rem;
+    }
+
+    .tv-photo {
+        width: 100%;
+        margin-left: -5rem;
+    }
+
+    .Tv h3 {
+        max-width: 80%;
+        text-align: center;
+    }
+
+}
